@@ -1,20 +1,20 @@
 *** *Installation*
 
-    1. *Read this entire post before installing.*
-    2. Download the jar file.
-    3. Stop your BungeeCord server, if it isn't already.
-    4. Put the CommandSync.jar file in your BungeeCord's plugin folder.
-    5. Start your BungeeCord server.
-    6. Stop your BungeeCord server.
-    7. Set the pass in the <BungeeCord>/plugins/CommandSync/config.txt.
-    8. Start your BungeeCord server.
-    9. Stop your Minecraft servers, if they aren't already.
-    10. Put the CommandSync.jar file in your plugin/mods folder on your Minecraft servers. Magically, they don't need to be under the same BungeeCord instance.
-    11. Start your Minecraft servers.
-    12. Stop your Minecraft servers.
-    13. In each <BukkitServer>/plugins/CommandSync/config.txt or <SpongeServer>/config/commandsync/config.txt put a UNIQUE name for identification. Example: survival, creative or whatever. Also put the pass that you set in CommandSyncServer's config.txt.
-    14. Start your Minecraft servers.
-    15. Woo, you're done!
+1. *Read this entire post before installing.*
+2. Download the jar file.
+3. Stop your BungeeCord server, if it isn't already.
+4. Put the CommandSync.jar file in your BungeeCord's plugin folder.
+5. Start your BungeeCord server.
+6. Stop your BungeeCord server.
+7. Set the pass in the <BungeeCord>/plugins/CommandSync/config.txt.
+8. Start your BungeeCord server.
+9. Stop your Minecraft servers, if they aren't already.
+10. Put the CommandSync.jar file in your plugin/mods folder on your Minecraft servers. Magically, they don't need to be under the same BungeeCord instance.
+11. Start your Minecraft servers.
+12. Stop your Minecraft servers.
+13. In each <BukkitServer>/plugins/CommandSync/config.txt or <SpongeServer>/config/commandsync/config.txt put a UNIQUE name for identification. Example: survival, creative or whatever. Also put the pass that you set in CommandSyncServer's config.txt.
+14. Start your Minecraft servers.
+15. Woo, you're done!
 
 *** *Usage*
 Here are some example uses.
