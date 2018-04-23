@@ -122,14 +122,14 @@ Start up all the servers.
 
 *** *Changelog* 
 
-Version 2.5 -►
+Version 2.5 ►
 Now one single file!.
 The id of the plugin on the Sponge API is changed.
 Fixed incorrect permissions in the Sponge API version.
 Fixed a small localization error on the Bukkit API.
 In language files, the symbol § is replaced by &.
 The SelectLocalization.yml file in the Bukkit API version was deleted. Now the parameter for changing the language in the main config.
-Now localization files are available on the Bungee and Sponge API. ◄-
+Now localization files are available on the Bungee and Sponge API. ◄
 
 Version 2.4 + Sponge 0.9 - Creation of commands for the server on Sponge API is completed.
 
