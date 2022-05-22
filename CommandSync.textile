@@ -92,6 +92,8 @@ If that diagram made no sense to you here it is in most basic text form.
 /sync player all /sync -> Single CSC -> CSS -> All Players -> Run
 /sync player <name> /sync -> Single CSC -> CSC -> Defined Player -> Run
 
+The `/proxysync` command with the same arguments is used for the proxy server.
+To execute the command "/sync console player <player_name>" you need the player to be online and the server name in the plugin configuration coincided with the server name in the configuration of the proxy server.
 Because of how it all works data has to be saved. So here's that explained.
 
 CommandSyncClient (CSC) saves:
